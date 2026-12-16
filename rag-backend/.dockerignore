@@ -1,0 +1,7 @@
+*
+!Dockerfile
+!requirements.txt
+!main.py
+!file_loader.py
+!rag_logic.py
+!utils.py
